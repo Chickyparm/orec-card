@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Original Real Estate Coupon | Activate</title>
+<style>
+  :root{--bg:#0b0b0c;--panel:#141416;--line:#2a2a2e;--gold:#c9a45c;--gold2:#f1d9a0;--silver:#c8c8cc;--text:#e9e7e2;--muted:#8d8b86}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(ellipse at top,#1a1a1d 0%,var(--bg) 60%);color:var(--text);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;min-height:100vh;line-height:1.5}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0;border-bottom:1px solid var(--line)}
+  .mark{font-family:Georgia,"Times New Roman",serif;letter-spacing:.32em;font-size:12px;color:var(--gold);text-transform:uppercase}
+  .hero{text-align:center;padding:80px 0 48px}
+  .eyebrow{font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(34px,5.4vw,60px);line-height:1.1;letter-spacing:.01em}
+  h1 .g{background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 45%,var(--gold) 70%,#9c7a3a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin:22px auto 0;max-width:560px;color:var(--silver);font-size:18px;font-weight:300}
+  .card-stage{display:flex;justify-content:center;padding:30px 0 70px;perspective:1200px}
+  .card{width:540px;max-width:94vw;aspect-ratio:85.6/54;border-radius:18px;position:relative;overflow:hidden;
+    background:linear-gradient(145deg,#1b1b1d 0%,#0e0e0f 55%,#141415 100%);
+    box-shadow:0 40px 80px -20px rgba(0,0,0,.85),0 0 0 1px #262629 inset,0 1px 0 #3a3a3e inset;
+    transform:rotateX(8deg) rotateY(-10deg);transition:transform .6s ease}
+  .card:hover{transform:rotateX(0) rotateY(0)}
+  .card::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.012) 0 2px,transparent 2px 5px);pointer-events:none}
+  .card::after{content:"";position:absolute;top:-60%;left:-30%;width:60%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.05),transparent);transform:rotate(20deg)}
+  .c-brand{position:absolute;top:22px;left:26px;font-family:Georgia,serif;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .c-tier{position:absolute;top:72px;right:26px;font-family:Georgia,serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+  .chip{position:absolute;top:62px;left:26px;width:46px;height:34px;border-radius:6px;background:linear-gradient(135deg,#e8cf91,#a8863f 50%,#e3c27a);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+  .chip::before{content:"";position:absolute;inset:8px 6px;border:1px solid rgba(0,0,0,.25);border-radius:3px}
+  .amount{position:absolute;left:26px;top:46%;font-family:"Courier New",monospace;font-size:clamp(32px,9vw,58px);letter-spacing:.08em;font-weight:700;
+    background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 40%,var(--gold) 65%,#8f6e33 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .c-label{position:absolute;left:26px;bottom:44px;font-size:9px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase}
+  .c-name{position:absolute;left:26px;bottom:22px;font-family:"Courier New",monospace;font-size:14px;letter-spacing:.14em;color:var(--silver);text-transform:uppercase}
+  .c-valid{position:absolute;right:26px;bottom:22px;font-family:"Courier New",monospace;font-size:11px;color:var(--silver);letter-spacing:.1em;text-align:right}
+  .c-valid span{display:block;font-size:8px;color:var(--muted);letter-spacing:.25em}
+  .scratch{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;
+    background:linear-gradient(135deg,#8e8e93,#d8d8dc 40%,#9a9aa0 60%,#c4c4c8);color:#1a1a1c;cursor:pointer;transition:opacity .7s ease,transform .7s ease;font-size:11px;letter-spacing:.35em;text-transform:uppercase;font-weight:600}
+  .scratch b{font-family:Georgia,serif;font-size:20px;letter-spacing:.12em;font-weight:400}
+  .scratch.gone{opacity:0;transform:scale(1.04);pointer-events:none}
+  .btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);background:transparent;padding:15px 34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;transition:all .3s}
+  .btn:hover{background:var(--gold);color:#0b0b0c}
+  .center{text-align:center}
+  section.activate{border-top:1px solid var(--line);padding:70px 0 80px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  h2{font-family:Georgia,serif;font-weight:400;font-size:32px;margin-bottom:16px}
+  .lede{color:var(--silver);font-weight:300}
+  .steps{margin-top:28px;list-style:none}
+  .steps li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:14px}
+  .steps li strong{color:var(--gold);font-weight:400;margin-right:12px;font-family:Georgia,serif}
+  form{background:var(--panel);border:1px solid var(--line);padding:34px}
+  label{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+  label:first-child{margin-top:0}
+  input,select{width:100%;background:#0d0d0e;border:1px solid var(--line);color:var(--text);padding:13px 14px;font-size:15px;outline:none;transition:border-color .2s;font-family:inherit;border-radius:0;-webkit-appearance:none;appearance:none}
+  select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+  input:focus,select:focus{border-color:var(--gold)}
+  form .btn{width:100%;margin-top:28px}
+  .success{display:none;text-align:center;background:var(--panel);border:1px solid var(--gold);padding:56px 34px}
+  .success h3{font-family:Georgia,serif;font-weight:400;font-size:28px;margin:14px 0 10px}
+  .success p{color:var(--silver);font-weight:300}
+  .seal{width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);margin:0 auto;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:24px}
+  footer{border-top:1px solid var(--line);padding:36px 0 50px;color:var(--muted);font-size:11.5px;line-height:1.7}
+  footer p+p{margin-top:10px}
+  .fine{max-width:620px;margin:0 auto;text-align:center;color:var(--muted);font-size:11.5px;line-height:1.7}
+  .fine p+p{margin-top:4px}
+  .buy{border-top:1px solid var(--line);padding:70px 0 80px}
+  .buy .head{text-align:center;max-width:620px;margin:0 auto 44px}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .tier{background:var(--panel);border:1px solid var(--line);padding:34px 28px;display:flex;flex-direction:column;text-align:center;transition:border-color .3s}
+  .tier:hover{border-color:var(--gold)}
+  .t-name{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--muted)}
+  .t-rebate{font-family:Georgia,serif;font-size:46px;margin:14px 0 4px;background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 40%,var(--gold) 65%,#8f6e33 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .t-sub{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
+  .t-row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:14px;color:var(--silver)}
+  .t-row b{color:var(--text);font-weight:500}
+  .t-fine{font-size:11px;color:var(--muted);line-height:1.6;margin:18px 0 24px;flex:1}
+  .tier .btn{width:100%;padding:14px 10px}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:24px;z-index:10}
+  .modal.open{display:flex}
+  .m-box{background:var(--panel);border:1px solid var(--gold);max-width:440px;width:100%;padding:40px 34px;text-align:center}
+  .m-box h3{font-family:Georgia,serif;font-weight:400;font-size:26px;margin:14px 0 8px}
+  .m-box p{color:var(--silver);font-weight:300;font-size:15px}
+  .m-sum{margin:22px 0;text-align:left}
+  .m-note{font-size:11px;color:var(--muted);margin-top:16px}
+  .m-actions{display:flex;gap:12px;margin-top:24px}.m-actions .btn{flex:1;padding:14px 10px}
+  @media(max-width:860px){.tiers{grid-template-columns:1fr}}
+  .promise{border-top:1px solid var(--line);padding:64px 0;text-align:center}
+  .promise .big{font-family:Georgia,serif;font-size:clamp(26px,3.6vw,40px);line-height:1.25;max-width:760px;margin:0 auto}
+  .promise .big .g{background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 45%,var(--gold) 70%,#9c7a3a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .promise .eyebrow{margin-bottom:18px}
+  .faq{border-top:1px solid var(--line);padding:70px 0 80px}
+  .faq .list{max-width:760px;margin:0 auto}
+  .faq details{border-bottom:1px solid var(--line);padding:20px 0}
+  .faq summary{cursor:pointer;list-style:none;font-family:Georgia,serif;font-size:20px;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--gold);font-size:22px;transition:transform .3s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{color:var(--silver);font-weight:300;margin-top:12px}
+  .how{border-top:1px solid var(--line);padding:70px 0 80px}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:40px}
+  .flow::before{content:"";position:absolute;top:28px;left:12.5%;right:12.5%;height:1px;background:linear-gradient(90deg,var(--gold),var(--line),var(--gold))}
+  .step{text-align:center;padding:0 16px;position:relative}
+  .num{width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;color:var(--gold);position:relative}
+  .step h4{font-family:Georgia,serif;font-weight:400;font-size:18px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14px}
+  .contact{border-top:1px solid var(--line);padding:64px 0;text-align:center}
+  .contact .lines{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;margin-top:22px}
+  .contact .lines div{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .contact .lines a{display:block;margin-top:8px;font-family:Georgia,serif;font-size:20px;letter-spacing:.02em;text-transform:none;color:var(--gold);text-decoration:none}
+  .about{max-width:640px;margin:0 auto 26px;text-align:center;color:var(--silver);font-size:13.5px}
+  .fmenu{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+  .fmenu a{color:var(--gold);text-decoration:none;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase}
+  .fmenu a:hover{color:var(--gold2)}
+  .mini-stage{perspective:900px;margin:18px auto 6px;width:100%;max-width:280px}
+  .mini{position:relative;width:100%;aspect-ratio:85.6/54;border-radius:14px;overflow:hidden;text-align:left;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;box-shadow:0 22px 40px -16px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.06) inset;will-change:transform}
+  .mini.moving{transition:transform .08s linear,box-shadow .3s ease}
+  .mini::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 5px);pointer-events:none}
+  .mini .sheen{position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);transform:translateX(var(--sx,-30%));transition:transform .45s ease;pointer-events:none;mix-blend-mode:soft-light}
+  .mini .m-brand{position:absolute;top:14px;left:16px;font-family:Georgia,serif;font-size:7.5px;letter-spacing:.24em;text-transform:uppercase}
+  .mini .m-chip{position:absolute;top:36px;left:16px;width:32px;height:24px;border-radius:5px;background:linear-gradient(135deg,#e8cf91,#a8863f 50%,#e3c27a);box-shadow:inset 0 0 0 1px rgba(0,0,0,.3)}
+  .mini .m-chip::before{content:"";position:absolute;inset:6px 4px;border:1px solid rgba(0,0,0,.28);border-radius:2px}
+  .mini .m-amt{position:absolute;left:16px;bottom:30px;font-family:"Courier New",monospace;font-weight:700;font-size:30px;letter-spacing:.06em}
+  .mini .m-lab{position:absolute;left:16px;bottom:14px;font-size:7px;letter-spacing:.28em;text-transform:uppercase}
+  .mini .m-tier{position:absolute;right:16px;bottom:14px;font-family:Georgia,serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+  .mini.gold{background:linear-gradient(140deg,#d9b872 0%,#b8924a 45%,#caa660 70%,#9f7b38 100%);color:#2a1f0c}
+  .mini.gold .m-chip{background:linear-gradient(135deg,#f3e2b3,#c9a85f 50%,#efd9a0)}
+  .mini.plat{background:linear-gradient(140deg,#e4e5e8 0%,#b9bcc2 45%,#d3d5d9 70%,#9ea1a8 100%);color:#1d1f23}
+  .mini.black{background:linear-gradient(145deg,#1d1d1f 0%,#0c0c0d 55%,#161617 100%);color:var(--gold)}
+  .mini.black .m-amt{background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 40%,var(--gold) 65%,#8f6e33 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .mini.black .m-lab{color:var(--silver)}
+  @media(max-width:780px){.flow{grid-template-columns:1fr 1fr;row-gap:34px}.flow::before{display:none}}
+  @media(max-width:780px){.grid{grid-template-columns:1fr;gap:36px}.hero{padding:56px 0 30px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="mark">The Original Real Estate Coupon</div></div></header>
+
+<main>
+  <section class="hero wrap">
+    <div class="eyebrow">Available now</div>
+    <h1>The Original<br><span class="g">Real Estate Coupon</span></h1>
+    <p class="sub">Cash back on your home purchase.</p>
+  </section>
+
+  <div class="card-stage">
+    <div class="card" id="card">
+      <div class="c-brand">The Original Real Estate Coupon</div>
+      <div class="c-tier">Black Card</div>
+      <div class="chip"></div>
+      <div class="amount">$10,000</div>
+      <div class="c-label">Cash Back at Closing</div>
+      <div class="c-name" id="cardName">Your Name Here</div>
+      <div class="scratch" id="scratch" role="button" tabindex="0" aria-label="Reveal your offer">
+        <b>Reveal Your Offer</b>Tap to scratch
+      </div>
+    </div>
+  </div>
+  <div class="center" style="margin-top:-30px;margin-bottom:70px">
+    <a href="#activate" class="btn">Activate My Card</a>
+  </div>
+
+  <section class="how" id="how-it-works">
+    <div class="wrap">
+      <div class="center"><h2>How it works</h2></div>
+      <div class="flow">
+        <div class="step"><div class="num">1</div><h4>Buy or receive your card</h4><p>Purchase a card or get one as a gift.</p></div>
+        <div class="step"><div class="num">2</div><h4>Activate it</h4><p>Save your cash back under your name in under a minute.</p></div>
+        <div class="step"><div class="num">3</div><h4>We connect you with a trusted local agent</h4><p>A top agent in your area reaches out to help you find your home.</p></div>
+        <div class="step"><div class="num">4</div><h4>You buy your home</h4><p>Claim your cash back within 90 days of closing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="buy" id="buy">
+    <div class="wrap">
+      <div class="head">
+        <h2>Buy a digital card</h2>
+        <p class="lede">Pick a card for yourself, or give one as a gift.</p>
+      </div>
+      <div class="tiers">
+        <div class="tier">
+          <div class="t-name">Gold</div>
+          <div class="mini-stage" style="margin-bottom:22px"><div class="mini gold"><div class="sheen"></div><div class="m-brand">The Original Real Estate Coupon</div><div class="m-chip"></div><div class="m-amt">$2,500</div><div class="m-lab">Cash back at closing</div><div class="m-tier">Gold</div></div></div>
+          <div class="t-row"><span>Card price</span><b>$100</b></div>
+          <div class="t-row"><span>For homes priced at</span><b>$325,000</b></div>
+          <p class="t-fine">You get your cash back after you buy your home with the agent we connect you with. It only applies to homes priced at or above the amount shown on your card. Claim it within 90 days of your closing date.</p>
+          <button type="button" class="btn buy-btn" data-tier="Gold" data-rebate="$2,500" data-price="$100" data-min="$325,000">Get This Card</button>
+        </div>
+        <div class="tier">
+          <div class="t-name">Platinum</div>
+          <div class="mini-stage" style="margin-bottom:22px"><div class="mini plat"><div class="sheen"></div><div class="m-brand">The Original Real Estate Coupon</div><div class="m-chip"></div><div class="m-amt">$5,000</div><div class="m-lab">Cash back at closing</div><div class="m-tier">Platinum</div></div></div>
+          <div class="t-row"><span>Card price</span><b>$250</b></div>
+          <div class="t-row"><span>For homes priced at</span><b>$650,000</b></div>
+          <p class="t-fine">You get your cash back after you buy your home with the agent we connect you with. It only applies to homes priced at or above the amount shown on your card. Claim it within 90 days of your closing date.</p>
+          <button type="button" class="btn buy-btn" data-tier="Platinum" data-rebate="$5,000" data-price="$250" data-min="$650,000">Get This Card</button>
+        </div>
+        <div class="tier">
+          <div class="t-name">Black Card</div>
+          <div class="mini-stage" style="margin-bottom:22px"><div class="mini black"><div class="sheen"></div><div class="m-brand">The Original Real Estate Coupon</div><div class="m-chip"></div><div class="m-amt">$10,000</div><div class="m-lab">Cash back at closing</div><div class="m-tier">Black Card</div></div></div>
+          <div class="t-row"><span>Card price</span><b>$500</b></div>
+          <div class="t-row"><span>For homes priced at</span><b>$1,300,000</b></div>
+          <p class="t-fine">You get your cash back after you buy your home with the agent we connect you with. It only applies to homes priced at or above the amount shown on your card. Claim it within 90 days of your closing date.</p>
+          <button type="button" class="btn buy-btn" data-tier="Black Card" data-rebate="$10,000" data-price="$500" data-min="$1,300,000">Get This Card</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="head center" style="margin-bottom:28px"><h2>Questions</h2></div>
+      <div class="list">
+        <details><summary>Does my card expire?</summary><p>No. Your card never expires. The only deadline is 90 days after your home purchase closes — that's when you must claim your cash back.</p></details>
+        <details><summary>What is this?</summary><p>A card worth real cash back when you buy a home. It's not a discount code or a coupon you have to haggle over.</p></details>
+        <details><summary>How do I get my cash back?</summary><p>Activate your card, and we'll connect you with a trusted local agent. After you close on your home, you claim your cash within 90 days.</p></details>
+        <details><summary>What if I don't buy a house?</summary><p>The card stays yours. If you never buy a home, there's simply no cash back to claim, and the card can't be refunded.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="activate" id="activate">
+    <div class="wrap grid">
+      <div>
+        <h2>Activate your card</h2>
+        <p class="lede">Tell us where to send your confirmation. Your cash back is saved under your name once you activate.</p>
+        <ul class="steps">
+          <li><strong>I</strong>Activate your card below</li>
+          <li><strong>II</strong>We connect you with a trusted local agent</li>
+          <li><strong>III</strong>You get your cash back after you close</li>
+        </ul>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <label for="tier">Which card do you have?</label>
+          <select id="tier" name="tier" required>
+            <option value="" disabled selected>Select your card</option>
+            <option value="$2,500" data-name="Gold">Gold ($2,500 cash back)</option>
+            <option value="$5,000" data-name="Platinum">Platinum ($5,000 cash back)</option>
+            <option value="$10,000" data-name="Black Card">Black Card ($10,000 cash back)</option>
+          </select>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          <label for="zip">ZIP code</label>
+          <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required>
+          <label for="timeline">When are you looking to buy?</label>
+          <select id="timeline" name="timeline" required>
+            <option value="" disabled selected>Select a timeframe</option>
+            <option>Within 3 months</option>
+            <option>Within 6 months</option>
+            <option>Within 12 months</option>
+            <option>Just exploring</option>
+            <option value="A gift">A gift</option>
+          </select>
+          <button type="submit" class="btn">Activate</button>
+        </form>
+        <div class="success" id="success">
+          <div class="seal">&#10003;</div>
+          <h3 id="successTitle">Your card is active</h3>
+          <p id="successMsg">Your $10,000 cash back is reserved. We'll be in touch shortly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <div class="lines">
+        <div>Email<a href="mailto:hello@example.com">hello@example.com</a></div>
+        <div>Phone<a href="tel:+15555550100">(555) 555-0100</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="fmenu" aria-label="Footer">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#terms" id="termsLink">Terms of Use</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <p class="about">The Original Real Estate Coupon. A real estate cash back service.</p>
+    <div class="fine" aria-label="The small print">
+      <p>Your cash back is paid after you close on a home priced at or above your card's minimum, bought with an agent we connect you with.</p>
+      <p>You have 90 days from your closing date to claim it.</p>
+      <p>Your card never expires.</p>
+      <p>If you don't buy a home, there's no cash back and the card can't be refunded.</p>
+      <p>The Original Real Estate Coupon is a marketing product, not a gift card or a bank card.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="m-box">
+    <div class="seal">&#9670;</div>
+    <h3>Checkout</h3>
+    <p id="mTier"></p>
+    <div class="m-sum">
+      <div class="t-row"><span>Cash back</span><b id="mRebate"></b></div>
+      <div class="t-row"><span>For homes priced at</span><b id="mMin"></b></div>
+      <div class="t-row"><span>Total due</span><b id="mPrice"></b></div>
+    </div>
+    <div class="m-actions">
+      <button type="button" class="btn" id="mCancel">Back</button>
+      <button type="button" class="btn" id="mPay">Pay</button>
+    </div>
+    <p class="m-note" id="mNote">Complete your purchase. Secure checkout.</p>
+  </div>
+</div>
+
+<div class="modal" id="terms" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+  <div class="m-box" style="text-align:left">
+    <h3 id="termsTitle" style="text-align:center">Terms of Use</h3>
+    <p style="margin-top:16px">You get your cash back after you buy your home with the agent we connect you with. It only applies to homes priced at or above the amount shown on your card. Claim it within 90 days of your closing date.</p>
+    <p style="margin-top:16px">Agents who receive referrals through this service may share a portion of their commission with The Original Real Estate Coupon as a referral fee. This does not affect the cash back amount shown on your card.</p>
+    <div class="m-actions"><button type="button" class="btn" id="termsClose">Close</button></div>
+  </div>
+</div>
+
+<script>
+  const s=document.getElementById('scratch');
+  const reveal=()=>s.classList.add('gone');
+  s.addEventListener('click',reveal);
+  s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')reveal();});
+  const nameIn=document.getElementById('name'),cardName=document.getElementById('cardName');
+  nameIn.addEventListener('input',()=>{cardName.textContent=nameIn.value.trim()||'Your Name Here';});
+  document.getElementById('form').addEventListener('submit',e=>{
+    e.preventDefault();
+    const f=e.target;let ok=true;
+    [...f.querySelectorAll('[required]')].forEach(el=>{const bad=!el.value||(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value))||(el.id==='zip'&&!/^\d{5}$/.test(el.value));el.style.borderColor=bad?'#a0463c':'';if(bad)ok=false;});
+    if(!ok)return;
+    reveal();
+    const first=nameIn.value.trim().split(' ')[0];
+    const tSel=document.getElementById('tier'),amt=tSel.value,tName=tSel.options[tSel.selectedIndex].dataset.name;
+    document.getElementById('successTitle').textContent='Congratulations'+(first?', '+first:'')+'!';
+    document.getElementById('successMsg').innerHTML='Your card is now activated. You are saving <strong style="color:var(--gold2);font-weight:400;font-family:Georgia,serif;font-size:1.25em">'+amt+'</strong> on your home purchase with your '+tName+(/card$/i.test(tName)?'':' card')+'. We\'ll be in touch shortly.';
+    f.style.display='none';document.getElementById('success').style.display='block';
+  });
+  const modal=document.getElementById('modal');
+  document.querySelectorAll('.buy-btn').forEach(b=>b.addEventListener('click',()=>{
+    document.getElementById('mTier').textContent=b.dataset.tier+(/card$/i.test(b.dataset.tier)?' (digital)':' digital card');
+    document.getElementById('mRebate').textContent=b.dataset.rebate;
+    document.getElementById('mMin').textContent=b.dataset.min;
+    document.getElementById('mPrice').textContent=b.dataset.price;
+    const ts=document.getElementById('tier');if(ts){ts.value=b.dataset.rebate;}
+    document.getElementById('mNote').textContent='Complete your purchase. Secure checkout.';
+    modal.classList.add('open');
+  }));
+  document.getElementById('mCancel').addEventListener('click',()=>modal.classList.remove('open'));
+  modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open');});
+  document.getElementById('mPay').addEventListener('click',()=>{document.getElementById('mNote').textContent='Thank you for your purchase. Your card is on its way.';});
+  const terms=document.getElementById('terms');
+  document.getElementById('termsLink').addEventListener('click',e=>{e.preventDefault();terms.classList.add('open');});
+  document.getElementById('termsClose').addEventListener('click',()=>terms.classList.remove('open'));
+  terms.addEventListener('click',e=>{if(e.target===terms)terms.classList.remove('open');});
+  document.querySelectorAll('.mini').forEach(c=>{
+    const st=c.parentElement;
+    st.addEventListener('mousemove',e=>{
+      const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      c.classList.add('moving');
+      c.style.transform=`rotateY(${x*22}deg) rotateX(${-y*18}deg) translateZ(6px)`;
+      c.style.boxShadow=`${-x*24}px ${26-y*10}px 44px -16px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06) inset`;
+      c.style.setProperty('--sx',`${x*80}%`);
+    });
+    st.addEventListener('mouseleave',()=>{c.classList.remove('moving');c.style.transform='';c.style.boxShadow='';c.style.removeProperty('--sx');});
+  });
+</script>
+</body>
+</html>
